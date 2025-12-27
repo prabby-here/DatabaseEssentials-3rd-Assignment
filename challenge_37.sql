@@ -1,0 +1,4 @@
+SELECT m.*, a.*
+FROM memberinfo m
+JOIN addressinfo a
+  ON m.member_id = a.member_id;

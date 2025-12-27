@@ -1,0 +1,3 @@
+SELECT *
+FROM bloodtest
+WHERE test_date BETWEEN '2015-01-01' AND '2019-01-31';
